@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend Day 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Caveat:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== FLOATING PETALS (ambient background) ===================== -->
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <!-- ===================== FLOWER DOT NAVIGATION ===================== -->
+  <nav class="flower-nav" id="flowerNav" aria-hidden="true">
+    <button class="flower-dot" data-target="page-gift" aria-label="Ke halaman hadiah">🌸</button>
+    <button class="flower-dot" data-target="page-letter" aria-label="Ke halaman surat">🌸</button>
+    <button class="flower-dot" data-target="page-everything" aria-label="Ke halaman alasan">🌸</button>
+    <button class="flower-dot" data-target="page-garden" aria-label="Ke halaman taman bunga">🌸</button>
+    <button class="flower-dot" data-target="page-gallery" aria-label="Ke halaman galeri">🌸</button>
+    <button class="flower-dot" data-target="page-playlist" aria-label="Ke halaman playlist">🌸</button>
+    <button class="flower-dot" data-target="page-closing" aria-label="Ke halaman penutup">🌸</button>
+  </nav>
+
+  <!-- ===================== INTRO / GIFT BOX SCENE ===================== -->
+  <section id="intro" class="intro">
+    <div class="sparkle-field" id="sparkleField"></div>
+
+    <p class="tap-hint">✨ Tekan Box nya Sayang ✨</p>
+
+    <div class="gift-box-wrap" id="giftBoxWrap">
+      <button class="gift-box" id="giftBox" aria-label="Buka kotak hadiah">
+        <span class="lid" id="lid">
+          <span class="bow">
+            <span class="bow-loop bow-loop-left"></span>
+            <span class="bow-loop bow-loop-right"></span>
+            <span class="bow-knot"></span>
+          </span>
+          <span class="ribbon-h"></span>
+        </span>
+        <span class="box-body">
+          <span class="ribbon-v"></span>
+          <span class="box-shine"></span>
+        </span>
+        <span class="box-shadow"></span>
+      </button>
+    </div>
+
+    <h1 class="intro-title">Happy Girlfriend Day</h1>
+    <p class="intro-sub">Hadiah spesial untuk perempuan yang ku sayang</p>
+
+    <div class="scroll-cue" id="scrollCue">
+      <span>gulir ke bawah</span>
+      <span class="scroll-cue-arrow">⌄</span>
+    </div>
+  </section>
+
+  <!-- ===================== MAIN CONTENT (revealed after box opens) ===================== -->
+  <main id="mainContent" class="main-content">
+
+    <!-- PAGE 1 : GIFT MESSAGE + PHOTO -->
+    <section id="page-gift" class="page page-gift">
+      <p class="eyebrow">🎀 putri rahmadiyani 🎀</p>
+      <h2 class="script-heading">A special gift for you</h2>
+      <p class="page-lead">Happy Girlfriend Day Sayangku</p>
+
+      <div class="photo-frame photo-frame--single">
+        <img src="img3.jpg" alt="Foto spesial untuk pacarku"
+             onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+        <div class="img-missing-note">
+          <span>📷</span>
+          <p>Taruh fotomu di sini<br><small>nama file: foto-utama.jpg</small></p>
+        </div>
+        <span class="photo-tape"></span>
+      </div>
+
+      <p class="page-caption">tiap bagiannya, ada sepotong kecil cerita kita 💖</p>
+
+      <button class="btn-explore" id="exploreBtn">
+        Explore <span class="btn-arrow">→</span>
+      </button>
+    </section>
+
+<!-- PAGE 2 : ENVELOPE -->
+    <section id="page-letter" class="page page-letter">
+      <p class="eyebrow">💌 surat 💌</p>
+      <h2 class="script-heading">Surat Spesial Dari Aku</h2>
+      <p class="page-lead"> Dibaca yaa 😊<span class="heart">🩷</span></p>
+
+      <p class="letter-hint" id="letterHint">sentuh segel hati nya sayang </p>
+
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-flap" id="envelopeFlap"></div>
+          <div class="envelope-front"></div>
+          <button class="wax-seal" id="waxSeal" aria-label="Buka surat">
+            <span class="wax-heart">♥</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2B : ISI SURAT (halaman baru, muncul setelah segel diklik) -->
+    <section id="page-letter-content" class="page page-letter-content hidden-page">
+      <p class="eyebrow">💌 isi surat 💌</p>
+      <h2 class="script-heading">Untuk kamu sayang</h2>
+
+      <div class="letter-paper" id="letterPaper">
+        <p class="letter-body">
+          Hallo Sayangg,<br><br>
+          Akuu cuma mauu bilang di antara semua hal baik yang pernah akuu alami kamu adalah yang paling
+          aku syukuri setiap hari. Timakasii yaa sudaa selalu ada untuk akuu baik di hari-hari biasa
+          maupun yang berat sekalipun, dan makasii sudaa mencintai aku dengan sepenuh hati
+          .<br><br>
+          Semoga hari ini mengingatkanmu betapa berharganya kamu bagii akuu bukan cumaa
+          hari ini, tapi setiap hari okeii. Akuu sayang kamuu lebih dari yang bisa diungkapkan dari
+          kata-kata.<br><br>
+          Happy Girlfriend Day cintaa.
+          <br><br>
+          Dengan sepenuh hati,<br>
+          <span class="letter-signature">Luthfi</span>
+        </p>
+      </div>
+
+      <p class="letter-scroll-note">scroll terus yaa untuk lanjut ke halaman berikutnya 🌷</p>
+    </section>
+
+    <!-- PAGE 3 : WHY YOU ARE MY EVERYTHING -->
+    <section id="page-everything" class="page page-everything">
+      <p class="eyebrow">💗 alasan akuu jatuh cinta sama kamuu 💗</p>
+      <h2 class="script-heading">Why You Are My Everything</h2>
+
+      <div class="reason-grid">
+        <div class="reason-card"><span class="reason-icon">😊</span><h3>Senyum manis kamu</h3><p>mampu mengubah hari berat akuu jadi ringan.</p></div>
+        <div class="reason-card"><span class="reason-icon">💖</span><h3>Good Heart</h3><p>selalu punya ruang untuk peduli, bahkan di hari tersulit kamu sekalipun.</p></div>
+        <div class="reason-card"><span class="reason-icon">🤗</span><h3>Pelukan hangat kamu</h3><p>tempat teraman/ternyaman yang pernah aku miliki.</p></div>
+        <div class="reason-card"><span class="reason-icon">😂</span><h3>Tawa kamu yang lucu</h3><p>suara favorit akuu sepanjang masa.</p></div>
+        <div class="reason-card"><span class="reason-icon">🤝</span><h3>Support tanpa batas</h3><p>membuat aku menjadi berani mengejar apapun itu.</p></div>
+        <div class="reason-card"><span class="reason-icon">✨</span><h3>Simple nya kamu</h3><p>karena hanya dengan menjadi diri kamu, kamu sudah cukup untuk aku.</p></div>
+        <div class="reason-card"><span class="reason-icon">🤩</span><h3>Betapa cantik nya kamu</h3><p>Dengan kecantikan yang kamu miliki siapa yang ga akan kagum sama kamu sayang</p></div>
+        <div class="reason-card"><span class="reason-icon">💡</span><h3>Pinter nya kamu</h3><p>Selalu pinter dalam bidang yang akuu belum pahami.</p></div>
+      </div>
+    </section>
+
+    <!-- PAGE 4 : VIRTUAL FLOWER GARDEN / BOUQUET -->
+    <section id="page-garden" class="page page-garden">
+      <p class="eyebrow">🌷 taman hati 🌷</p>
+      <h2 class="script-heading">Buket Bunga Virtual</h2>
+      <p class="page-lead">arahin kursor ke tiap bungaa nya sayang 🌼</p>
+
+      <div class="bouquet">
+        <div class="pot">
+          <div class="pot-rim"></div>
+        </div>
+        <div class="stem stem-1"></div>
+        <div class="stem stem-2"></div>
+        <div class="stem stem-3"></div>
+        <div class="stem stem-4"></div>
+        <div class="stem stem-5"></div>
+
+        <div class="flower flower-1" data-name="Mawar cintaku">
+          <div class="petal-ring pink">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+        <div class="flower flower-2" data-name="Bunga kesayangan">
+          <div class="petal-ring white">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="flower-center gold"></div>
+        </div>
+        <div class="flower flower-3" data-name="Bunga manis">
+          <div class="petal-ring deep">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+        <div class="flower flower-4" data-name="Bunga ceria">
+          <div class="petal-ring white">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="flower-center gold"></div>
+        </div>
+        <div class="flower flower-5" data-name="Bunga hatiku">
+          <div class="petal-ring pink">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="leaf leaf-1"></div>
+        <div class="leaf leaf-2"></div>
+        <div class="leaf leaf-3"></div>
+      </div>
+      <p class="bouquet-caption" id="bouquetCaption">setiap bunga di sini punya arti sendiri 🌸</p>
+    </section>
+
+    <!-- PAGE 5 : PHOTO GALLERY -->
+    <section id="page-gallery" class="page page-gallery">
+      <p class="eyebrow">📸 koleksi foto favorit aku 📸</p>
+      <h2 class="script-heading">My Favorite Girlfriend Pictures</h2>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas1.jpeg" alt="Foto galeri 1" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-1.jpg</p></div>
+          </div>
+          <figcaption>FIRSTT FOTBARR KITAA DAG DIG DUG BANGTT</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas2.jpg" alt="Foto galeri 2" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-2.jpg</p></div>
+          </div>
+          <figcaption>Kece Sayang Hehe 😎</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas3.jpg" alt="Foto galeri 3" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-3.jpg</p></div>
+          </div>
+          <figcaption>Disini entah mengapa kamuu cantikk bangtt sambil megang bunga dan ituu akuu yang poto sendirii 🌸</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas4.jpg" alt="Foto galeri 4" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-4.jpg</p></div>
+          </div>
+          <figcaption>AKUU SUKAA STYLE KAMUU YANGG INIII 💖</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas5.jpg" alt="Foto galeri 5" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-5.jpg</p></div>
+          </div>
+          <figcaption>ehh di poto diem diem</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas6.jpg" alt="Foto galeri 6" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-6.jpg</p></div>
+          </div>
+          <figcaption>LUCUUU BNGTTT IMUTT SAYANGG 💖</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas7.jpg" alt="Foto galeri 6" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-6.jpg</p></div>
+          </div>
+          <figcaption>sukaa karnaa first foto at ramadhan sayang 🌙</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-photo"><img src="atas8.jpg" alt="Foto galeri 6" onerror="this.style.display='none'; this.parentElement.classList.add('img-missing')">
+            <div class="img-missing-note"><span>📷</span><p>galeri-6.jpg</p></div>
+          </div>
+          <figcaption>CANTIKKKK BANGTTTT MELELEH AKUUU 🔥</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PAGE 6 : PLAYLIST -->
+    <section id="page-playlist" class="page page-playlist">
+      <p class="eyebrow">🎧 Our Playlist 🎧</p>
+      <h2 class="script-heading">Girlfriend Day Playlist</h2>
+
+      <div class="playlist-card">
+        <div class="playlist-header">
+          <div class="playlist-cover">💿</div>
+          <div class="playlist-meta">
+            <p class="playlist-title">Lagu-lagu Kita</p>
+            <p class="playlist-sub">dibuat khusus oleh lutpi · 5 lagu</p>
+          </div>
+        </div>
+
+        <ul class="track-list" id="trackList">
+          <li class="track" data-index="0">
+            <button class="track-play" aria-label="Putar lagu 1">
+              <span class="icon-play">▶</span>
+              <span class="icon-pause">❚❚</span>
+              <span class="eq"><i></i><i></i><i></i></span>
+            </button>
+            <div class="track-info">
+              <p class="track-name">We Can't Be Friend</p>
+              <p class="track-artist">Ariana Grande</p>
+            </div>
+            <div class="track-progress"><div class="track-progress-fill"></div></div>
+            <span class="track-time">0:00</span>
+            <audio src="WeCantBeFriends.mp3" preload="none"></audio>
+          </li>
+          <li class="track" data-index="1">
+            <button class="track-play" aria-label="Putar lagu 2">
+              <span class="icon-play">▶</span>
+              <span class="icon-pause">❚❚</span>
+              <span class="eq"><i></i><i></i><i></i></span>
+            </button>
+            <div class="track-info">
+              <p class="track-name">Be With You</p>
+              <p class="track-artist">Akon</p>
+            </div>
+            <div class="track-progress"><div class="track-progress-fill"></div></div>
+            <span class="track-time">0:00</span>
+            <audio src="BeWithYou.mp3" preload="none"></audio>
+          </li>
+          <li class="track" data-index="2">
+            <button class="track-play" aria-label="Putar lagu 3">
+              <span class="icon-play">▶</span>
+              <span class="icon-pause">❚❚</span>
+              <span class="eq"><i></i><i></i><i></i></span>
+            </button>
+            <div class="track-info">
+              <p class="track-name">Angel Numbers</p>
+              <p class="track-artist">Chris Brown</p>
+            </div>
+            <div class="track-progress"><div class="track-progress-fill"></div></div>
+            <span class="track-time">0:00</span>
+            <audio src="AngelNumbers.mp3" preload="none"></audio>
+          </li>
+          <li class="track" data-index="3">
+            <button class="track-play" aria-label="Putar lagu 4">
+              <span class="icon-play">▶</span>
+              <span class="icon-pause">❚❚</span>
+              <span class="eq"><i></i><i></i><i></i></span>
+            </button>
+            <div class="track-info">
+              <p class="track-name">About You</p>
+              <p class="track-artist">The 1975</p>
+            </div>
+            <div class="track-progress"><div class="track-progress-fill"></div></div>
+            <span class="track-time">0:00</span>
+            <audio src="AboutYou.mp3" preload="none"></audio>
+          </li>
+          <li class="track" data-index="4">
+            <button class="track-play" aria-label="Putar lagu 5">
+              <span class="icon-play">▶</span>
+              <span class="icon-pause">❚❚</span>
+              <span class="eq"><i></i><i></i><i></i></span>
+            </button>
+            <div class="track-info">
+              <p class="track-name">We Fell In Love In October</p>
+              <p class="track-artist">Girl In Red</p>
+            </div>
+            <div class="track-progress"><div class="track-progress-fill"></div></div>
+            <span class="track-time">0:00</span>
+            <audio src="wefellinloveinoctober.mp3" preload="none"></audio>
+          </li>
+        </ul>
+        <p class="playlist-note"></p>
+      </div>
+    </section>
+
+    <!-- PAGE 7 : CLOSING -->
+    <section id="page-closing" class="page page-closing">
+      <div class="closing-sparkle" id="closingSparkle"></div>
+      <span class="closing-heart">💗</span>
+      <h2 class="script-heading closing-title">Terima Kasii sayangg</h2>
+      <p class="closing-text">
+        Dari sebuah hadiah kecil inii , aku titipkan semua rasa terima kasii, sayang, dan
+        syukur karena kamu ada di hidupku. Kamuu adalah hadiah paling indah yang pernah akuu miliki.
+      </p>
+      <p class="closing-text closing-text--small">
+        Happy Girlfriend Day. Semoga cerita kita masih panjang, dan setiap babnya
+        sehangat pelukan. Aku sangat menyayangi kamu, hari ini, esok, dan selamanya. i love you
+      </p>
+      <p class="closing-signature">— dengan seluruh cinta, Lutpew</p>
+    </section>
+
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
